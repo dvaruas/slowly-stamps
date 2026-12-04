@@ -1,15 +1,11 @@
-.PHONY: setup
-setup:
-	python3 -m venv venv
-
-.PHONY: install
-install:
-	./venv/bin/pip3 install -r myapp/requirements.txt
+.PHONY: init
+init:
+	uv sync
 
 .PHONY: run
 run:
-	./venv/bin/python3 myapp/wsgi.py
+	uv run myapp/wsgi.py
 
 .PHONY: diff
 diff:
-	./venv/bin/python3 scripts/find_stamps.diff.py
+	uv run scripts/find_stamps_diff.py

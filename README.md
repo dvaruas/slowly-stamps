@@ -12,7 +12,7 @@ which stamps you have sent to which of your pals.
 ## Running the App
 
 * Prerequisites - install [make](https://www.gnu.org/software/make/) in your system.
-* One time run - `make setup` to setup the `venv`, and `make install` to install the requirements for the app.
+* One time run - `make init` to setup.
 * Once setup, simply run the app using - `make run`.
 * Access frontend at : <http://localhost:5000>
 
